@@ -1,0 +1,18 @@
+# Inference dependencies used by the upstream DeepSeek-OCR-2 Transformers model.
+transformers==4.46.3
+tokenizers==0.20.3
+PyMuPDF
+img2pdf
+einops
+easydict
+addict
+Pillow
+numpy
+
+# App export helper
+python-docx
+
+# Starlette web server
+starlette
+uvicorn
+websockets

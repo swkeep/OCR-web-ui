@@ -1,0 +1,19 @@
+# Local environments and dependencies
+.venv/
+node_modules/
+test/node_modules/
+frontend/node_modules/
+frontend/dist/
+__pycache__/
+*.py[cod]
+
+# Downloaded model weights and runtime user data
+/models/
+/data/
+
+# Optional upstream checkout used for reference/development
+/DeepSeek-OCR-2/
+
+# Logs and generated archives
+*.log
+/ocr.7z
