@@ -8,7 +8,13 @@
 
 ![DeepSeek OCR 2 preview](.github/images/preview.jpg)
 
-A local desktop web app for running **DeepSeek-OCR-2** on images and PDFs. Organize documents into projects, run OCR on an NVIDIA GPU, review the results, and export recognized text as Markdown or Word documents. The interface supports English and Persian.
+A local desktop web app for running **DeepSeek-OCR-2** on images and PDFs. Organize documents into projects, run OCR on an NVIDIA GPU, review the results, and export recognized text as Markdown or Word documents.
+
+## Download for Windows
+
+Visit the [GitHub Releases page](https://github.com/swkeep/OCR-web-ui/releases/latest) to download a published version.
+
+**There is no one-click Windows installer attached yet.** Until one is published, the Releases page only provides the project source code, which requires the setup steps below and a separate model download of about 12 GB.
 
 ## Features
 
